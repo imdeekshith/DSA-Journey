@@ -1,0 +1,13 @@
+How does code run?
+code.cpp(source file)-->Compiler-->code.exe(Executable file)-->Hello World(Output)
+Source file:
+It is the file where we write the actual code.
+Compiler:
+Compiler is a software that converts source code to ececutable code(machine code).
+Executable file:
+Machine understands only 0,1 (bits) so complier converts and gives machine code.
+Output:
+The output is displayed in the vs code screen through terminal.
+->Therefore to run a code, there are two steps:
+1.Compile(it checks whether the code doesn't have any syntax or logical error and then compiles it).
+2.Run(After the compilation the code will run).
