@@ -1,0 +1,8 @@
+What happens in the memory?
+It works in stack.
+1.When a fuction is called, in stack memory a layer is created
+for it know as stack frame.All the variables beloging to that 
+function will go to their frame.
+2.As the function returns the value then the frame will become
+again empty.
+3.The current function is at the top of the stack.
