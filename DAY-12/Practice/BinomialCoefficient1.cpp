@@ -1,4 +1,4 @@
-#include<iostream>
+#include<iostream>  //This is nPr not nCr(binomial coefficient)
 using namespace std;
 int binomial(int n,int r){
     int fact1=1;
@@ -20,4 +20,5 @@ int main()
     cout<<"Binomial coefficient="<<res;
     return 0;
 }
+
     
