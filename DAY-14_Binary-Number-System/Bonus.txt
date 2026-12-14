@@ -1,0 +1,2 @@
+Try to read up about 3 Bitwise Operators in C++: OR (|), AND (&) and NOT (~).
+[Refer Link]= https://en.wikipedia.org/wiki/Bitwise_operation .
