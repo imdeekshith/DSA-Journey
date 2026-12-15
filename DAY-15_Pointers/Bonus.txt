@@ -1,0 +1,5 @@
+Bonus : Try to read up about Dangling Pointers.
+*A dangling pointer in C++ is a pointer that points to a memory
+ location that has already been freed or is no longer valid.
+*In simple words: The pointer is still holding an address,
+but the memory it points to is no longer available for use.
