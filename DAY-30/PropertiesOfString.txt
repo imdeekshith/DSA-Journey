@@ -1,0 +1,5 @@
+1.C++ Strings are objects of pre-defined string class in STL(Standard Templet Library).
+2.C++ Strings have useful member functions.
+3.C++ Strings are dynamic(there size can change while runtime).
+4.C++ Strings support operations like +,==,>,< etc.
+5.C++ Strings are sorted continuously in memory.
