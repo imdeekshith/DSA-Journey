@@ -1,0 +1,9 @@
+Static Memory Allocation:
+1.allocation at compile time.
+2.uses stack memory.
+3.get free automatically.
+
+Dynamic Memory Allocation:
+1.allocation at run time(new operator).
+2.uses heep memory.
+3.need to be freed explicity(delete operator).
