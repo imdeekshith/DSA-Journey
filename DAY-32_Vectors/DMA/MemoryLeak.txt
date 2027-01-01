@@ -1,0 +1,10 @@
+Memory Leak:
+A memory leak occurs when programmers create a memory in a heep and forgot to delete it.
+Leads to reduced performance due to depletion of available memory.
+
+NOTE: 
+1.In C++ when the program completes its entire exicution that means the stack becomes 
+  empty , so the heep also will be deleted automatically.
+2.But in development cases the code will be continues in backend and all and also 
+  server of website will be running in that case we need to delete the heep after 
+  complition of the part.
